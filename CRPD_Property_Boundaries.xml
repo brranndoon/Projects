@@ -1,0 +1,287 @@
+<?xml version="1.0" encoding="UTF-8"?><metadata>
+    <idinfo>
+        <citation>
+            <citeinfo>
+                <title>CRPD Property Boundaries</title>
+                <geoform>vector digital data</geoform>
+            </citeinfo>
+        </citation>
+        <descript>
+            <abstract>This layer shows the boundaries of properties owned or leased by the Columbus Recreation and Parks Department (CRPD). Types of properties include community parks, conservation/natural areas, golf courses, neighborhood parks, and others.</abstract>
+            <purpose>This layer shows the boundaries of properties owned or leased by the Columbus Recreation and Parks Department (CRPD).</purpose>
+        </descript>
+        <status>
+            <update>As needed</update>
+        </status>
+        <spdom>
+            <bounding>
+                <westbc>-83.181971</westbc>
+                <eastbc>-82.775323</eastbc>
+                <northbc>40.277825</northbc>
+                <southbc>39.808773</southbc>
+            </bounding>
+        </spdom>
+        <keywords>
+            <theme>
+                <themekt>None</themekt>
+                <themekey>Ohio</themekey>
+                <themekey>City</themekey>
+                <themekey>Columbus</themekey>
+                <themekey>Boundaries</themekey>
+                <themekey>Recreation</themekey>
+                <themekey>Parks</themekey>
+            </theme>
+        </keywords>
+        <accconst>None</accconst>
+        <useconst>This data is dedicated to the public domain under the Creative Commons Universal License (CC0).</useconst>
+        <ptcontac>
+            <cntinfo>
+                <cntorgp>
+                    <cntorg>City of Columbus, Department of Technology</cntorg>
+                    <cntper>GIS Division</cntper>
+                </cntorgp>
+                <cntemail>ColumbusGIS@columbus.gov</cntemail>
+            </cntinfo>
+        </ptcontac>
+        <datacred>City of Columbus, Recreation and Parks Department.</datacred>
+        <native>Microsoft Windows 7 Version 6.1 (Build 7601) Service Pack 1; Esri ArcGIS 10.3.1.4959</native>
+    </idinfo>
+    <spdoinfo>
+        <direct>Vector</direct>
+        <ptvctinf>
+            <sdtsterm>
+                <sdtstype>GT-polygon composed of chains</sdtstype>
+                <ptvctcnt>501</ptvctcnt>
+            </sdtsterm>
+        </ptvctinf>
+    </spdoinfo>
+    <eainfo>
+        <detailed>
+            <enttyp>
+                <enttypl>COC.TBL_COLUMBUS_PARKS</enttypl>
+            </enttyp>
+            <attr>
+                <attrlabl>OBJECTID</attrlabl>
+                <attrdef>Internal feature number.</attrdef>
+                <attrdefs>ESRI</attrdefs>
+                <attrdomv>
+                    					
+                    <udom>Sequential unique whole numbers that are automatically generated.</udom>
+                    				
+                </attrdomv>
+            </attr>
+            <attr>
+                <attrlabl>NAME</attrlabl>
+                <attrdef>Park name.</attrdef>
+                <attrdefs>City of Columbus Recreation and Parks Department</attrdefs>
+            </attr>
+            <attr>
+                <attrlabl>CATEGORY</attrlabl>
+                <attrdef>Classification system for managed properties.</attrdef>
+                <attrdefs>Columbus Recreation and Parks Department</attrdefs>
+                <attrdomv>
+                    					
+                    <edom>
+                        						
+                        <edomv>CNP</edomv>
+                        						
+                        <edomvd>Columbus Nature Preserve:  Designated nature preserves. Natural or reclaimed lands that are left largely undisturbed and managed for their ecological value.</edomvd>
+                        					
+                    </edom>
+                    				
+                </attrdomv>
+                <attrdomv>
+                    					
+                    <edom>
+                        						
+                        <edomv>COM</edomv>
+                        						
+                        <edomvd>Community Park:  Serves a larger area (2-3 mile radius) and has more facilities than a Neighborhood Park. Usually contains tennis courts, picnic areas, athletic fields, shelters, playground, parking lot, etc.</edomvd>
+                        					
+                    </edom>
+                    				
+                </attrdomv>
+                <attrdomv>
+                    					
+                    <edom>
+                        						
+                        <edomv>CON</edomv>
+                        						
+                        <edomvd>Conservation/Natural Area:  Parkland acquired to protect and preserve significant natural areas, wetlands, ravines, usually along waterways. No development planned. Limited public access.</edomvd>
+                        					
+                    </edom>
+                    				
+                </attrdomv>
+                <attrdomv>
+                    					
+                    <edom>
+                        						
+                        <edomv>GLF</edomv>
+                        						
+                        <edomvd>Golf Course:  Property used as golf course.</edomvd>
+                        					
+                    </edom>
+                    				
+                </attrdomv>
+                <attrdomv>
+                    					
+                    <edom>
+                        						
+                        <edomv>LEA</edomv>
+                        						
+                        <edomvd>Leased Property:  Parkland leased by and from the City. See Comment section for specifications on leased property. Examples: Columbus Zoo, COSI.</edomvd>
+                        					
+                    </edom>
+                    				
+                </attrdomv>
+                <attrdomv>
+                    					
+                    <edom>
+                        						
+                        <edomv>MUT</edomv>
+                        						
+                        <edomvd>Multi-Use Trail or Greenway/bikeway:  Bike trails throughout county. Usually paved and designed for multi-use such as bike riding, walking, and jogging.</edomvd>
+                        					
+                    </edom>
+                    				
+                </attrdomv>
+                <attrdomv>
+                    					
+                    <edom>
+                        						
+                        <edomv>NGH</edomv>
+                        						
+                        <edomvd>Neighborhood Park:  Developed park serving a neighborhood (1/2 mile radius). Usually contains playground, basketball, picnic tables, walks, and field game area. Sometimes has parking and shelter.</edomvd>
+                        					
+                    </edom>
+                    				
+                </attrdomv>
+                <attrdomv>
+                    					
+                    <edom>
+                        						
+                        <edomv>NOS</edomv>
+                        						
+                        <edomvd>Neighborhood Open Space:  Park area with no playground or other facilities but mowed regularly. Sometimes has picnic tables and benches.</edomvd>
+                        					
+                    </edom>
+                    				
+                </attrdomv>
+                <attrdomv>
+                    					
+                    <edom>
+                        						
+                        <edomv>OPR</edomv>
+                        						
+                        <edomvd>Operations/Non Park Area:  Usually a maintenance area, offices, nursery, parking lot, etc.</edomvd>
+                        					
+                    </edom>
+                    				
+                </attrdomv>
+                <attrdomv>
+                    					
+                    <edom>
+                        						
+                        <edomv>PLR</edomv>
+                        						
+                        <edomvd>Parkland Reserve:  Property acquired through donation or purchase that will most likely be developed into a park. Development will occur when need and/or funds are available.</edomvd>
+                        					
+                    </edom>
+                    				
+                </attrdomv>
+                <attrdomv>
+                    					
+                    <edom>
+                        						
+                        <edomv>REG</edomv>
+                        						
+                        <edomvd>Regional Park:  Serves a large regional area with various facilities and uses often athletic related. Examples: Berliner Park, Anheuser-Busch, Three Creeks. Some Regional parks are less developed and provide more natural areas, such as Big Run Park.</edomvd>
+                        					
+                    </edom>
+                    				
+                </attrdomv>
+                <attrdomv>
+                    					
+                    <edom>
+                        						
+                        <edomv>RES</edomv>
+                        						
+                        <edomvd>Reservoir Park and Facilities:  Land and Water associated with the three Columbus reservoirs.</edomvd>
+                        					
+                    </edom>
+                    				
+                </attrdomv>
+                <attrdomv>
+                    					
+                    <edom>
+                        						
+                        <edomv>SPU</edomv>
+                        						
+                        <edomvd>Special Use Park or Facility:  Area providing unique or special attraction, usually without traditional park structures and facilities. Examples: Park of Roses, Battelle Park, Bicentennial Park, Cultural Arts Center. Dodge Skateboard Park, Etc.</edomvd>
+                        					
+                    </edom>
+                    				
+                </attrdomv>
+                <attrdomv>
+                    					
+                    <edom>
+                        						
+                        <edomv>STI</edomv>
+                        						
+                        <edomvd>Street Islands:  ROW street islands maintained by Recreation &amp; Parks Department</edomvd>
+                        					
+                    </edom>
+                    				
+                </attrdomv>
+            </attr>
+            <attr>
+                <attrlabl>SHAPE</attrlabl>
+                <attrdef>Feature geometry.</attrdef>
+                <attrdefs>ESRI</attrdefs>
+                <attrdomv>
+                    					
+                    <udom>Coordinates defining the features.</udom>
+                    				
+                </attrdomv>
+            </attr>
+            <attr>
+                <attrlabl>CALC_ACRES</attrlabl>
+                <attrdef>Calculated area, in acres, of the park boundary polygon.</attrdef>
+                <attrdefs>City of Columbus Recreation and Parks Department</attrdefs>
+            </attr>
+            <attr>
+                <attrlabl>GLOBALID</attrlabl>
+            </attr>
+            <attr>
+                <attrlabl>COMMENTS</attrlabl>
+                <attrdef>Additional information about a park that does not apply to another field.</attrdef>
+                <attrdefs>City of Columbus Recreation and Parks Department</attrdefs>
+            </attr>
+            <attr>
+                <attrlabl>RESTRICTIONS</attrlabl>
+                <attrdef>Indicates the existence of deed restrictions and a general description thereof.</attrdef>
+                <attrdefs>City of Columbus Recreation and Parks Department</attrdefs>
+            </attr>
+            <attr>
+                <attrlabl>DEEDEDACREAGE</attrlabl>
+            </attr>
+            <attr>
+                <attrlabl>SHAPE.AREA</attrlabl>
+            </attr>
+            <attr>
+                <attrlabl>SHAPE.LEN</attrlabl>
+            </attr>
+        </detailed>
+    </eainfo>
+    <metainfo>
+        <metd>20170703</metd>
+        <metc>
+            <cntinfo>
+                <!--no contact person or organization name available-->
+            </cntinfo>
+        </metc>
+        <metstdn>FGDC Content Standard for Digital Geospatial Metadata</metstdn>
+        <metstdv>FGDC-STD-001-1998</metstdv>
+        <mettc>local time</mettc>
+    </metainfo>
+</metadata>
